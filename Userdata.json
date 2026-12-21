@@ -17,4 +17,10 @@
         "expirydate": "28-11-2027",
         "Allowoffline": false
       },
+       {
+       "device_id": "557007a91b5b7bf4",
+        "key": "sby1111",
+        "expirydate": "27-12-2026",
+        "Allowoffline": false
+      },
 ]
