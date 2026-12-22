@@ -29,4 +29,10 @@
         "expirydate": "22-12-2026",
         "Allowoffline": false
       },
+      {
+       "device_id": "3c8da096f422b8db",
+        "key": "sby3333",
+        "expirydate": "23-12-2026",
+        "Allowoffline": false
+      },
 ]
